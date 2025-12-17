@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <title>Weather API</title>
+</head>
+
+<body class="bg-dark">
+
+  <div class="container min-vh-100 d-flex flex-column justify-content-center">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-6 col-lg-4">
+
+        <!-- Title -->
+        <h1 class="text-center mb-4" style="color:#ff00ff;">
+          Weather API by Ashley
+        </h1>
+
+        <form id="weather-form">
+
+          <div class="mb-4">
+            <label class="form-label text-white mb-2">Latitude</label>
+            <input
+              type="number"
+              id="latitude"
+              class="form-control text-center"
+              placeholder="Enter Latitude"
+            />
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label text-white mb-2">Longitude</label>
+            <input
+              type="number"
+              id="longitude"
+              class="form-control text-center"
+              placeholder="Enter Longitude"
+            />
+          </div>
+
+          <button
+            id="getWeatherBtn"
+            type="button"
+            class="btn btn-outline-light w-100 mb-3">
+            Get Weather Results
+          </button>
+
+        </form>
+
+        <div
+          id="weather-result"
+          class="text-center text-white fs-4 mt-3"
+        ></div>
+
+      </div>
+    </div>
+  </div>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    defer
+  ></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
